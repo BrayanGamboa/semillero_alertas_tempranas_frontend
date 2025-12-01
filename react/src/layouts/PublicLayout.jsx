@@ -1,0 +1,7 @@
+export const PublicLayout = ({ children }) => {
+  return (
+    <div className="min-h-screen">
+      {children}
+    </div>
+  );
+};
